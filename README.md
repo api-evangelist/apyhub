@@ -66,7 +66,7 @@
 
 ApyHub is a marketplace of certified, production-ready HTTP APIs. One API key and one subscription work across every service in the catalog, metered in 'atoms' (a per-call credit unit). The catalog spans 451 services from 19 providers across 21 categories - AI, file conversion and manipulation, data extraction and validation, SEO, geolocation, finance, HR and more - and is MCP-ready by default. Every page is available as Markdown by appending .md to its path.
 
-**Areas:** API Marketplace · API Platform · Utility APIs · Document Conversion · Data Processing · Artificial Intelligence · MCP · Agent Ready
+**Areas:** API Marketplace · API Platform · Utility APIs · Document Conversion · Data Processing · Artificial Intelligence · MCP
 
 ## ApyHub on APIs.io
 
@@ -315,29 +315,29 @@ Everything profiled for ApyHub is published on APIs.io rather than in this repos
 - [Research Keywords API](https://apis.io/apis/apyhub/se-ranking-keyword-research/) — SE Ranking Data API | Keyword Research - comprehensive keyword analysis and discovery
 - [Get SERP Results API](https://apis.io/apis/apyhub/se-ranking-serp-results-classic/) — SE Ranking Data API | SERP Results - retrieve the top 100 search engine results pages (SERPs) for any keyword in real-time
 - [Audit Website SEO API](https://apis.io/apis/apyhub/se-ranking-website-audit/) — SE Ranking Data API | Website Audit - provides a comprehensive suite of tools to programmatically manage the full lifecycle of your technical SEO audits
-- [ApyHub Artificial Intelligence API](https://apis.io/apis/apyhub/apyhub-artificial-intelligence-api/) — The Artificial Intelligence API from ApyHub — 98 operation(s) for artificial intelligence.
-- [ApyHub Audio Processing API](https://apis.io/apis/apyhub/apyhub-audio-processing-api/) — The Audio Processing API from ApyHub — 23 operation(s) for audio processing.
-- [ApyHub Communications API](https://apis.io/apis/apyhub/apyhub-communications-api/) — The Communications API from ApyHub — 3 operation(s) for communications.
-- [ApyHub Data Extraction API](https://apis.io/apis/apyhub/apyhub-data-extraction-api/) — The Data Extraction API from ApyHub — 50 operation(s) for data extraction.
-- [ApyHub Data Validation API](https://apis.io/apis/apyhub/apyhub-data-validation-api/) — The Data Validation API from ApyHub — 10 operation(s) for data validation.
-- [ApyHub Developer Tools API](https://apis.io/apis/apyhub/apyhub-developer-tools-api/) — The Developer Tools API from ApyHub — 120 operation(s) for developer tools.
 - [ApyHub E-commerce Quick Tools API](https://apis.io/apis/apyhub/apyhub-e-commerce-quick-tools-api/) — The E-commerce Quick Tools API from ApyHub — 1 operation(s) for e-commerce quick tools.
-- [ApyHub File Conversion API](https://apis.io/apis/apyhub/apyhub-file-conversion-api/) — The File Conversion API from ApyHub — 145 operation(s) for file conversion.
-- [ApyHub File Manipulation API](https://apis.io/apis/apyhub/apyhub-file-manipulation-api/) — The File Manipulation API from ApyHub — 40 operation(s) for file manipulation.
 - [ApyHub File Security API](https://apis.io/apis/apyhub/apyhub-file-security-api/) — The File Security API from ApyHub — 4 operation(s) for file security.
-- [ApyHub Finance API](https://apis.io/apis/apyhub/apyhub-finance-api/) — The Finance API from ApyHub — 2 operation(s) for finance.
-- [ApyHub Geolocation API](https://apis.io/apis/apyhub/apyhub-geolocation-api/) — The Geolocation API from ApyHub — 2 operation(s) for geolocation.
-- [ApyHub HR API](https://apis.io/apis/apyhub/apyhub-hr-api/) — The HR API from ApyHub — 10 operation(s) for hr.
-- [ApyHub Marketing API](https://apis.io/apis/apyhub/apyhub-marketing-api/) — The Marketing API from ApyHub — 10 operation(s) for marketing.
-- [ApyHub Security & Privacy API](https://apis.io/apis/apyhub/apyhub-security-privacy-api/) — The Security & Privacy API from ApyHub — 3 operation(s) for security & privacy.
-- [ApyHub SEO API](https://apis.io/apis/apyhub/apyhub-seo-api/) — The SEO API from ApyHub — 7 operation(s) for seo.
-- [ApyHub Smart Generation API](https://apis.io/apis/apyhub/apyhub-smart-generation-api/) — The Smart Generation API from ApyHub — 6 operation(s) for smart generation.
 - [ApyHub Standard Data API](https://apis.io/apis/apyhub/apyhub-standard-data-api/) — The Standard Data API from ApyHub — 1 operation(s) for standard data.
-- [ApyHub Uncategorized API](https://apis.io/apis/apyhub/apyhub-uncategorized-api/) — The Uncategorized API from ApyHub — 14 operation(s) for uncategorized.
 - [ApyHub Convert API](https://apis.io/apis/apyhub/apyhub-convert-api/) — Document conversion utilities
 - [ApyHub Currency API](https://apis.io/apis/apyhub/apyhub-currency-api/) — Currency conversion utilities
 - [ApyHub Extract API](https://apis.io/apis/apyhub/apyhub-extract-api/) — Data extraction utilities
 - [ApyHub Generate API](https://apis.io/apis/apyhub/apyhub-generate-api/) — Document generation utilities
+- [ApyHub Artificial Intelligence API](https://apis.io/apis/apyhub/apyhub-artificial-intelligence-api/) — The Artificial Intelligence API from ApyHub, for artificial intelligence.
+- [ApyHub Audio Processing API](https://apis.io/apis/apyhub/apyhub-audio-processing-api/) — The Audio Processing API from ApyHub, for audio processing.
+- [ApyHub Communications API](https://apis.io/apis/apyhub/apyhub-communications-api/) — The Communications API from ApyHub, for communications.
+- [ApyHub Data Extraction API](https://apis.io/apis/apyhub/apyhub-data-extraction-api/) — The Data Extraction API from ApyHub, for data extraction.
+- [ApyHub Data Validation API](https://apis.io/apis/apyhub/apyhub-data-validation-api/) — The Data Validation API from ApyHub, for data validation.
+- [ApyHub Developer Tools API](https://apis.io/apis/apyhub/apyhub-developer-tools-api/) — The Developer Tools API from ApyHub, for developer tools.
+- [ApyHub File Conversion API](https://apis.io/apis/apyhub/apyhub-file-conversion-api/) — The File Conversion API from ApyHub, for file conversion.
+- [ApyHub File Manipulation API](https://apis.io/apis/apyhub/apyhub-file-manipulation-api/) — The File Manipulation API from ApyHub, for file manipulation.
+- [ApyHub Finance API](https://apis.io/apis/apyhub/apyhub-finance-api/) — The Finance API from ApyHub, for finance.
+- [ApyHub Geolocation API](https://apis.io/apis/apyhub/apyhub-geolocation-api/) — The Geolocation API from ApyHub, for geolocation.
+- [ApyHub HR API](https://apis.io/apis/apyhub/apyhub-hr-api/) — The HR API from ApyHub, for hr.
+- [ApyHub Marketing API](https://apis.io/apis/apyhub/apyhub-marketing-api/) — The Marketing API from ApyHub, for marketing.
+- [ApyHub Security & Privacy API](https://apis.io/apis/apyhub/apyhub-security-privacy-api/) — The Security & Privacy API from ApyHub, for security & privacy.
+- [ApyHub SEO API](https://apis.io/apis/apyhub/apyhub-seo-api/) — The SEO API from ApyHub, for seo.
+- [ApyHub Smart Generation API](https://apis.io/apis/apyhub/apyhub-smart-generation-api/) — The Smart Generation API from ApyHub, for smart generation.
+- [ApyHub Uncategorized API](https://apis.io/apis/apyhub/apyhub-uncategorized-api/) — The Uncategorized API from ApyHub, for uncategorized.
 
 ### Published properties
 
@@ -353,12 +353,14 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Apyhub Agentic Access](https://apis.io/agentic-access/apyhub/apyhub-agentic-access/)
+- [ApyHub Agentic Access](https://apis.io/agentic-access/apyhub/apyhub-agentic-access/)
 
-#### JSON Schema (1)
+#### JSON Schema (3)
 
 The data models the API reads and writes.
 
+- [ConversionResult](https://apis.io/schemas/apyhub/apyhub-conversion-result/)
+- [CurrencyConversionResult](https://apis.io/schemas/apyhub/apyhub-currency-conversion-result/)
 - [ConversionRequest](https://apis.io/schemas/apyhub/conversion-request/)
 
 #### JSON Structure (1)
@@ -394,37 +396,38 @@ Postman and Open Collection request collections.
 - [ApyHub Convert Extract API](https://apis.io/collections/apyhub/open-apyhub-extract-api/)
 - [ApyHub Convert Generate API](https://apis.io/collections/apyhub/open-apyhub-generate-api/)
 
-#### Governance rules (2)
+#### Governance rules (3)
 
 Spectral rulesets for the provider's contracts.
 
 - [ApyHub — jsonschema rules](https://apis.io/rules/apyhub/apyhub-jsonschema-spectral-rules/)
+- [ApyHub API Rules](https://apis.io/rules/apyhub/apyhub-rules/)
 - [ApyHub API Rules](https://apis.io/rules/apyhub/apyhub-spectral-rules/)
 
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Apyhub Authentication](https://apis.io/security/apyhub/apyhub-authentication/)
-- [Apyhub Domain Security](https://apis.io/security/apyhub/apyhub-domain-security/)
+- [ApyHub Authentication](https://apis.io/security/apyhub/apyhub-authentication/)
+- [ApyHub Domain Security](https://apis.io/security/apyhub/apyhub-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Apyhub Plans Pricing](https://apis.io/plans/apyhub/apyhub-plans-pricing/)
+- [ApyHub Plans Pricing](https://apis.io/plans/apyhub/apyhub-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Apyhub Rate Limits](https://apis.io/rate-limits/apyhub/apyhub-rate-limits/)
+- [ApyHub Rate Limits](https://apis.io/rate-limits/apyhub/apyhub-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Apyhub Finops](https://apis.io/finops/apyhub/apyhub-finops/)
+- [ApyHub Finops](https://apis.io/finops/apyhub/apyhub-finops/)
 
 ## Where to find this API
 
@@ -432,6 +435,9 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://apyhub.com)
 - [Pricing](https://apyhub.com/pricing)
+- [Sign up](https://apyhub.com/signup)
+- [GitHub](https://github.com/apyhub)
+- [Status](https://status.apyhub.com/)
 
 ## API Evangelist rating
 
